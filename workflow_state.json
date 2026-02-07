@@ -1,0 +1,51 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "research_orchestrator": {
+      "agent_id": "6986f165f5a1ea08fb05f68f",
+      "name": "Research Orchestrator",
+      "type": "manager",
+      "status": "created",
+      "response_schema": "response_schemas/research_orchestrator_response.json"
+    },
+    "research_discovery_agent": {
+      "agent_id": "6986f116909c57be26680df4",
+      "name": "Research Discovery Agent",
+      "type": "sub-agent",
+      "status": "created",
+      "response_schema": "response_schemas/research_discovery_agent_response.json"
+    },
+    "summarization_agent": {
+      "agent_id": "6986f12c66daebcd26150e09",
+      "name": "Summarization Agent",
+      "type": "sub-agent",
+      "status": "created",
+      "response_schema": "response_schemas/summarization_agent_response.json"
+    },
+    "insight_extraction_agent": {
+      "agent_id": "6986f13ce31e7bbb7ef45a40",
+      "name": "Insight Extraction Agent",
+      "type": "sub-agent",
+      "status": "created",
+      "response_schema": "response_schemas/insight_extraction_agent_response.json"
+    },
+    "article_recommender_agent": {
+      "agent_id": "6986f14f6124778c193013ff",
+      "name": "Article Recommender Agent",
+      "type": "sub-agent",
+      "status": "created",
+      "response_schema": "response_schemas/article_recommender_agent_response.json"
+    }
+  },
+  "manager_agent": {
+    "agent_id": "6986f165f5a1ea08fb05f68f",
+    "managed_agents": [
+      "6986f116909c57be26680df4",
+      "6986f12c66daebcd26150e09",
+      "6986f13ce31e7bbb7ef45a40",
+      "6986f14f6124778c193013ff"
+    ]
+  },
+  "total_agents": 5,
+  "created_at": "2026-02-07T00:00:00Z"
+}

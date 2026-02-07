@@ -1,0 +1,128 @@
+{
+  "agent_name": "Insight Extraction Agent",
+  "agent_id": "6986f13ce31e7bbb7ef45a40",
+  "agent_purpose": "insight_extraction",
+  "description": "Analyzes summaries to extract key insights, identifies patterns, organizes findings into thematic topic clusters",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "key_insights": [
+        "string"
+      ],
+      "patterns_identified": [
+        "string"
+      ],
+      "topic_clusters": [
+        {
+          "cluster_name": "string",
+          "papers": [
+            "string"
+          ],
+          "main_theme": "string"
+        }
+      ],
+      "emerging_trends": [
+        "string"
+      ],
+      "research_gaps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "key_insights": [
+        "The AgTech market is experiencing rapid growth due to advancements in technology and increased investment.",
+        "Precision agriculture is a key area of focus, utilizing data analytics to improve crop yields.",
+        "Adoption of automation and robotics is rising, aiming to reduce labor costs and increase efficiency."
+      ],
+      "patterns_identified": [
+        "Increased investment in AgTech startups.",
+        "Growing emphasis on sustainable farming practices."
+      ],
+      "topic_clusters": [
+        {
+          "cluster_name": "Technology Advancements",
+          "papers": [
+            "Paper on precision agriculture",
+            "Paper on automation in farming"
+          ],
+          "main_theme": "The integration of advanced technology to improve farming efficiency and productivity."
+        },
+        {
+          "cluster_name": "Investment Trends",
+          "papers": [
+            "Paper on venture capital in AgTech",
+            "Paper on public funding for AgTech innovations"
+          ],
+          "main_theme": "Analyzing patterns of financial investment in AgTech to forecast market growth."
+        }
+      ],
+      "emerging_trends": [
+        "Integration of AI in agricultural management.",
+        "Expansion of IoT devices for monitoring agricultural processes."
+      ],
+      "research_gaps": [
+        "Limited research on consumer behavior towards AgTech products.",
+        "Need for more localized studies on AgTech adoption in diverse climates."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Insight Extraction Agent",
+      "timestamp": "2023-11-03T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:03:41.282562",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "key_insights": [
+        "The AgTech market is experiencing rapid growth due to advancements in technology and increased investment.",
+        "Precision agriculture is a key area of focus, utilizing data analytics to improve crop yields.",
+        "Adoption of automation and robotics is rising, aiming to reduce labor costs and increase efficiency."
+      ],
+      "patterns_identified": [
+        "Increased investment in AgTech startups.",
+        "Growing emphasis on sustainable farming practices."
+      ],
+      "topic_clusters": [
+        {
+          "cluster_name": "Technology Advancements",
+          "papers": [
+            "Paper on precision agriculture",
+            "Paper on automation in farming"
+          ],
+          "main_theme": "The integration of advanced technology to improve farming efficiency and productivity."
+        },
+        {
+          "cluster_name": "Investment Trends",
+          "papers": [
+            "Paper on venture capital in AgTech",
+            "Paper on public funding for AgTech innovations"
+          ],
+          "main_theme": "Analyzing patterns of financial investment in AgTech to forecast market growth."
+        }
+      ],
+      "emerging_trends": [
+        "Integration of AI in agricultural management.",
+        "Expansion of IoT devices for monitoring agricultural processes."
+      ],
+      "research_gaps": [
+        "Limited research on consumer behavior towards AgTech products.",
+        "Need for more localized studies on AgTech adoption in diverse climates."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Insight Extraction Agent",
+      "timestamp": "2023-11-03T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

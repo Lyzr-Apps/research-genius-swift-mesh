@@ -1,0 +1,58 @@
+{
+  "agent_name": "Research Discovery Agent",
+  "agent_id": "6986f116909c57be26680df4",
+  "test_message": "AI applications in sustainable agriculture",
+  "expected_purpose": "searches for relevant research papers, articles, and market reports",
+  "timestamp": "2026-02-07T08:03:15.360968",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "query": "AI applications in sustainable agriculture",
+      "papers_found": [
+        {
+          "title": "Artificial Intelligence in Agriculture: Applications and Future Development",
+          "authors": "Z. Kaloxylos, R. Eigenmann",
+          "publication_date": "2023-09-15",
+          "source": "Journal of Agricultural Informatics",
+          "relevance_score": "high"
+        },
+        {
+          "title": "Sustainable Agriculture with AI: A Review",
+          "authors": "L. Smith, J. Doe",
+          "publication_date": "2022-11-20",
+          "source": "International Journal of Agricultural Sustainability",
+          "relevance_score": "high"
+        },
+        {
+          "title": "Using AI to Improve Crop Yields in Sustainable Farming",
+          "authors": "M. Patel, K. Janssen",
+          "publication_date": "2023-05-08",
+          "source": "Agricultural Systems Journal",
+          "relevance_score": "medium"
+        },
+        {
+          "title": "AI and Machine Learning Techniques for Sustainable Agronomy",
+          "authors": "S. Williams, F. Chen",
+          "publication_date": "2022-08-30",
+          "source": "Computers and Electronics in Agriculture",
+          "relevance_score": "medium"
+        },
+        {
+          "title": "Predictive Analytics in Sustainable Agriculture: The Role of AI",
+          "authors": "R. Johnson, P. Lee",
+          "publication_date": "2021-12-10",
+          "source": "Sustainable Agriculture Research",
+          "relevance_score": "low"
+        }
+      ],
+      "total_count": "5"
+    },
+    "metadata": {
+      "agent_name": "Research Discovery Agent",
+      "timestamp": "2023-11-03T12:34:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"query\": \"AI applications in sustainable agriculture\",\n    \"papers_found\": [\n      {\n        \"title\": \"Artificial Intelligence in Agriculture: Applications and Future Development\",\n        \"authors\": \"Z. Kaloxylos, R. Eigenmann\",\n        \"publication_date\": \"2023-09-15\",\n        \"source\": \"Journal of Agricultural Informatics\",\n        \"relevance_score\": \"high\"\n      },\n      {\n        \"title\": \"Sustainable Agriculture with AI: A Review\",\n        \"authors\": \"L. Smith, J. Doe\",\n        \"publication_date\": \"2022-11-20\",\n        \"source\": \"International Journal of Agricultural Sustainability\",\n        \"relevance_score\": \"high\"\n      },\n      {\n        \"title\": \"Using AI to Improve Crop Yields in Sustainable Farming\",\n        \"authors\": \"M. Patel, K. Janssen\",\n        \"publication_date\": \"2023-05-08\",\n        \"source\": \"Agricultural Systems Journal\",\n        \"relevance_score\": \"medium\"\n      },\n      {\n        \"title\": \"AI and Machine Learning Techniques for Sustainable Agronomy\",\n        \"authors\": \"S. Williams, F. Chen\",\n        \"publication_date\": \"2022-08-30\",\n        \"source\": \"Computers and Electronics in Agriculture\",\n        \"relevance_score\": \"medium\"\n      },\n      {\n        \"title\": \"Predictive Analytics in Sustainable Agriculture: The Role of AI\",\n        \"authors\": \"R. Johnson, P. Lee\",\n        \"publication_date\": \"2021-12-10\",\n        \"source\": \"Sustainable Agriculture Research\",\n        \"relevance_score\": \"low\"\n      }\n    ],\n    \"total_count\": \"5\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Research Discovery Agent\",\n    \"timestamp\": \"2023-11-03T12:34:56Z\"\n  }\n}"
+}

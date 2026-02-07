@@ -1,0 +1,133 @@
+{
+  "agent_name": "Article Recommender Agent",
+  "agent_id": "6986f14f6124778c193013ff",
+  "agent_purpose": "article_recommendation",
+  "description": "Suggests related papers and articles based on extracted insights and topic clusters for further exploration",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "recommended_papers": [
+        {
+          "title": "string",
+          "authors": "string",
+          "relevance_reason": "string",
+          "topic_cluster": "string",
+          "priority": "string"
+        }
+      ],
+      "suggested_search_queries": [
+        "string"
+      ],
+      "related_research_areas": [
+        "string"
+      ],
+      "total_recommendations": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "recommended_papers": [
+        {
+          "title": "Sustainable Packaging: An Overview",
+          "authors": "John Doe, Jane Smith",
+          "relevance_reason": "Provides a comprehensive overview of sustainable packaging practices that can inform food startups about current trends and innovations.",
+          "topic_cluster": "sustainable packaging",
+          "priority": "high"
+        },
+        {
+          "title": "Eco-Friendly Packaging Solutions for the Food Industry",
+          "authors": "Alice Johnson, Robert Brown",
+          "relevance_reason": "Discusses specific eco-friendly materials and their applications in the food industry, which is beneficial for food startups exploring sustainable options.",
+          "topic_cluster": "eco-friendly materials",
+          "priority": "high"
+        },
+        {
+          "title": "Consumer Perception of Sustainable Packaging",
+          "authors": "Emily Green, David White",
+          "relevance_reason": "Explores consumer attitudes towards sustainable packaging, providing insights into market demands that food startups should consider.",
+          "topic_cluster": "consumer perception",
+          "priority": "medium"
+        },
+        {
+          "title": "Challenges and Opportunities in Sustainable Food Packaging",
+          "authors": "Michael Black, Susan Grey",
+          "relevance_reason": "Highlights potential challenges in implementing sustainable packaging solutions, along with opportunities for innovation.",
+          "topic_cluster": "challenges and opportunities",
+          "priority": "medium"
+        }
+      ],
+      "suggested_search_queries": [
+        "sustainable packaging trends in the food industry",
+        "eco-friendly packaging innovations",
+        "consumer attitudes towards sustainable food packaging"
+      ],
+      "related_research_areas": [
+        "eco-design",
+        "green supply chain management"
+      ],
+      "total_recommendations": "4"
+    },
+    "metadata": {
+      "agent_name": "Article Recommender Agent",
+      "timestamp": "2023-11-04T14:23:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:03:51.681474",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "recommended_papers": [
+        {
+          "title": "Sustainable Packaging: An Overview",
+          "authors": "John Doe, Jane Smith",
+          "relevance_reason": "Provides a comprehensive overview of sustainable packaging practices that can inform food startups about current trends and innovations.",
+          "topic_cluster": "sustainable packaging",
+          "priority": "high"
+        },
+        {
+          "title": "Eco-Friendly Packaging Solutions for the Food Industry",
+          "authors": "Alice Johnson, Robert Brown",
+          "relevance_reason": "Discusses specific eco-friendly materials and their applications in the food industry, which is beneficial for food startups exploring sustainable options.",
+          "topic_cluster": "eco-friendly materials",
+          "priority": "high"
+        },
+        {
+          "title": "Consumer Perception of Sustainable Packaging",
+          "authors": "Emily Green, David White",
+          "relevance_reason": "Explores consumer attitudes towards sustainable packaging, providing insights into market demands that food startups should consider.",
+          "topic_cluster": "consumer perception",
+          "priority": "medium"
+        },
+        {
+          "title": "Challenges and Opportunities in Sustainable Food Packaging",
+          "authors": "Michael Black, Susan Grey",
+          "relevance_reason": "Highlights potential challenges in implementing sustainable packaging solutions, along with opportunities for innovation.",
+          "topic_cluster": "challenges and opportunities",
+          "priority": "medium"
+        }
+      ],
+      "suggested_search_queries": [
+        "sustainable packaging trends in the food industry",
+        "eco-friendly packaging innovations",
+        "consumer attitudes towards sustainable food packaging"
+      ],
+      "related_research_areas": [
+        "eco-design",
+        "green supply chain management"
+      ],
+      "total_recommendations": "4"
+    },
+    "metadata": {
+      "agent_name": "Article Recommender Agent",
+      "timestamp": "2023-11-04T14:23:00Z"
+    }
+  },
+  "test_passed": true
+}

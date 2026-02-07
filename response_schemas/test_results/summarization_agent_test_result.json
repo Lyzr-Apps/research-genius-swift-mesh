@@ -1,0 +1,42 @@
+{
+  "agent_name": "Summarization Agent",
+  "agent_id": "6986f12c66daebcd26150e09",
+  "test_message": "Summarize research on machine learning for crop yield prediction",
+  "expected_purpose": "processes discovered papers and generates concise, structured summaries",
+  "timestamp": "2026-02-07T08:03:25.791311",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "paper_summaries": [
+        {
+          "paper_title": "Machine Learning Approaches for Crop Yield Prediction: A Review",
+          "methodology": "This paper reviews machine learning models such as decision trees, random forests, support vector machines, and neural networks used for predicting crop yields. It analyzes these methods based on their predictive accuracy and computational efficiency.",
+          "key_findings": [
+            "Machine learning models can significantly improve the accuracy of crop yield predictions compared to traditional methods.",
+            "Neural networks and ensemble learning methods like random forests are particularly effective in capturing complex relationships in agricultural data."
+          ],
+          "conclusions": "The integration of machine learning technologies provides a robust framework for improving the precision of crop yield forecasts, which can aid in agricultural planning and policy-making.",
+          "limitations": "The study highlights challenges such as the need for large datasets, the variability of climatic conditions, and the computational cost associated with training complex models."
+        },
+        {
+          "paper_title": "Evaluating Machine Learning Models in Predicting Regional Crop Yields",
+          "methodology": "The study applies and compares the performance of regression-based machine learning models, including linear regression, random forest, and gradient boosting, using regional agricultural datasets.",
+          "key_findings": [
+            "Gradient boosting models demonstrated superior accuracy in predicting regional yields.",
+            "The availability and quality of input data significantly impact the model performance."
+          ],
+          "conclusions": "While no single machine learning model is universally optimal, the use of ensemble techniques like gradient boosting enhances predictive accuracy and provides a viable tool for regional yield forecasting.",
+          "limitations": "The effectiveness of models is limited by data scarcity and the high degree of variability in regional agricultural practices."
+        }
+      ],
+      "total_papers_summarized": "2"
+    },
+    "metadata": {
+      "agent_name": "Summarization Agent",
+      "timestamp": "2023-11-03T10:15:30Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"paper_summaries\": [\n      {\n        \"paper_title\": \"Machine Learning Approaches for Crop Yield Prediction: A Review\",\n        \"methodology\": \"This paper reviews machine learning models such as decision trees, random forests, support vector machines, and neural networks used for predicting crop yields. It analyzes these methods based on their predictive accuracy and computational efficiency.\",\n        \"key_findings\": [\n          \"Machine learning models can significantly improve the accuracy of crop yield predictions compared to traditional methods.\",\n          \"Neural networks and ensemble learning methods like random forests are particularly effective in capturing complex relationships in agricultural data.\"\n        ],\n        \"conclusions\": \"The integration of machine learning technologies provides a robust framework for improving the precision of crop yield forecasts, which can aid in agricultural planning and policy-making.\",\n        \"limitations\": \"The study highlights challenges such as the need for large datasets, the variability of climatic conditions, and the computational cost associated with training complex models.\"\n      },\n      {\n        \"paper_title\": \"Evaluating Machine Learning Models in Predicting Regional Crop Yields\",\n        \"methodology\": \"The study applies and compares the performance of regression-based machine learning models, including linear regression, random forest, and gradient boosting, using regional agricultural datasets.\",\n        \"key_findings\": [\n          \"Gradient boosting models demonstrated superior accuracy in predicting regional yields.\",\n          \"The availability and quality of input data significantly impact the model performance.\"\n        ],\n        \"conclusions\": \"While no single machine learning model is universally optimal, the use of ensemble techniques like gradient boosting enhances predictive accuracy and provides a viable tool for regional yield forecasting.\",\n        \"limitations\": \"The effectiveness of models is limited by data scarcity and the high degree of variability in regional agricultural practices.\"\n      }\n    ],\n    \"total_papers_summarized\": \"2\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Summarization Agent\",\n    \"timestamp\": \"2023-11-03T10:15:30Z\"\n  }\n}"
+}

@@ -1,0 +1,84 @@
+{
+  "workflow_name": "Research Assistant Workflow",
+  "description": "Complete research workflow with orchestrator and specialized sub-agents",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Research Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "research_orchestrator",
+      "type": "Agent",
+      "label": "Research Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "6986f165f5a1ea08fb05f68f",
+      "agent_name": "Research Orchestrator"
+    },
+    {
+      "id": "research_discovery_agent",
+      "type": "Agent",
+      "label": "Research Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f116909c57be26680df4",
+      "agent_name": "Research Discovery Agent"
+    },
+    {
+      "id": "summarization_agent",
+      "type": "Agent",
+      "label": "Summarization Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f12c66daebcd26150e09",
+      "agent_name": "Summarization Agent"
+    },
+    {
+      "id": "insight_extraction_agent",
+      "type": "Agent",
+      "label": "Insight Extraction Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f13ce31e7bbb7ef45a40",
+      "agent_name": "Insight Extraction Agent"
+    },
+    {
+      "id": "article_recommender_agent",
+      "type": "Agent",
+      "label": "Article Recommender Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f14f6124778c193013ff",
+      "agent_name": "Article Recommender Agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Research Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "research_orchestrator"
+    },
+    {
+      "source": "research_orchestrator",
+      "target": "research_discovery_agent"
+    },
+    {
+      "source": "research_orchestrator",
+      "target": "summarization_agent"
+    },
+    {
+      "source": "research_orchestrator",
+      "target": "insight_extraction_agent"
+    },
+    {
+      "source": "research_orchestrator",
+      "target": "article_recommender_agent"
+    },
+    {
+      "source": "research_orchestrator",
+      "target": "output_node"
+    }
+  ]
+}
